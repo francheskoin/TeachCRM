@@ -1,0 +1,6 @@
+@TeachCRM.AuthService_HostAddress = http://localhost:5078
+
+GET {{TeachCRM.AuthService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

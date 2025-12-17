@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ScheduleService/TeachCRM.ScheduleService.csproj" />
+  <Project Path="TeachCRM.AuthService/TeachCRM.AuthService.csproj" />
+  <Project Path="TeachCRM.TeacherService/TeachCRM.TeacherService.csproj" />
+</Solution>
